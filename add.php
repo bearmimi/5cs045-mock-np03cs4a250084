@@ -1,0 +1,1 @@
+make add.php to add data fro form to database take index as context
